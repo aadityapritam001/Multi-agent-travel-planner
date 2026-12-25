@@ -3,7 +3,7 @@
 A Travel Planner : Multi-agent system helps in planning itinerary with flight and hotel rooms selections as per your budget, location and time
 
 ## Features
-- fligh agent : helps you provide various flight options for your travel journey/plan
+- flight agent : helps you provide various flight options for your travel journey/plan
 - hotel agent : select or provide multiple options as per your budget and best options
 
 ## Prerequisites
@@ -17,8 +17,8 @@ A Travel Planner : Multi-agent system helps in planning itinerary with flight an
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com
-   cd project-name
+   git clone https://github.com/aadityapritam001/Multi-agent-travel-planner.git
+   cd Multi-agent-travel-planner
    ```
 
 2. Create a virtual environment and install dependencies:
