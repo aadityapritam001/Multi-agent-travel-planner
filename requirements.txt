@@ -1,0 +1,9 @@
+langchain
+langchain_groq
+langgraph
+dotenv
+requests
+serpapi
+tavily
+langgraph-checkpoint-postgres
+psycopg
