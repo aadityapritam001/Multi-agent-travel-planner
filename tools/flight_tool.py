@@ -17,8 +17,9 @@ def get_flight_info(query):
     "departure_id": query["from"],
     "arrival_id": query["to"],
     "currency": "INR",
-    "type": "2",
-    "outbound_date": query["date"]
+    "type": "1",
+    "outbound_date": query["start_date"],
+    "return_date":query["return_date"]
     })
 
     response_data = results["best_flights"]
