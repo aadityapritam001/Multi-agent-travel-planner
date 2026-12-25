@@ -1,4 +1,4 @@
-# Project Name
+# Multi-Agent Travel Planner System
 
 A Travel Planner : Multi-agent system helps in planning itinerary with flight and hotel rooms selections as per your budget, location and time
 
